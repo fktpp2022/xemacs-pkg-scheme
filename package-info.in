@@ -1,0 +1,19 @@
+(scheme
+  (standards-version 1.1
+   version VERSION
+   author-version AUTHOR_VERSION
+   date DATE
+   build-date BUILD_DATE
+   maintainer MAINTAINER
+   distribution xemacs
+   priority low
+   category CATEGORY
+   dump nil
+   description "Front-end support for Inferior Scheme."
+   filename FILENAME
+   md5sum MD5SUM
+   size SIZE
+   provides (scheme xscheme cmuscheme cmuscheme48)
+   requires (REQUIRES)
+   type regular
+))

@@ -1,0 +1,165 @@
+2014-05-26  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.22 released.
+
+2014-05-25  Michael Sperber  <mike@xemacs.org>
+
+	* cmuscheme48.el (scheme48-send-definition): Use `make-temp-file'
+	instead of a constant file name.
+
+2014-05-15  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.21 released.
+
+2014-05-15  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.20 released.
+
+2014-05-13  Jerry James  <james@xemacs.org>
+
+	* .cvsignore: Remove.
+	* .hgignore: New file.
+
+2013-03-09  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.19 released.
+
+2013-03-08  Michael Sperber  <mike@xemacs.org>
+
+	* scheme.el (scheme-mode-variables): Set `imenu-syntax-alist'
+	correctly, synching with GNU Emacs.
+
+2009-11-14  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.18 released.
+
+2009-10-21  Marcus Crestani <marcus@crestani.de>
+
+	* cmuscheme48.el (run-scsh): Follow 2007-03-27 change in
+	`run-scheme'.
+
+2009-10-21  Marcus Crestani <marcus@crestani.de>
+
+	* cmuscheme.el (run-scheme): Initialize `scheme-program-name' and
+	`scheme-program-args' before calling `inferior-scheme-mode'.  This
+	allows using them in hooks.
+
+2007-12-28  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.17 released.
+
+2007-12-28  Mike Sperber  <mike@xemacs.org>
+
+	* cmuscheme.el (scheme-args-to-list): If the command line is
+	empty, don't create an empty argument.
+
+2007-08-23  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.16 released.
+
+2007-08-23  Mike Sperber  <mike@xemacs.org>
+
+	* cmuscheme.el (run-scheme): Fix argument-processing bug from
+	2007-03-27 patch.
+
+2007-03-27  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.15 released.
+
+2007-03-27  Mike Sperber  <mike@xemacs.org>
+
+	* cmuscheme.el (scheme-program-args): Add.
+	* cmuscheme.el (run-scheme): Ask for the name of the Scheme
+	program and its arguments separately.  Otherwise, we prevent
+	Windows users from using file names with spaces in them, such as
+	"c:\Program Files\...".
+
+2003-10-28  Norbert Koch  <viteno@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.14 released.
+
+2003-10-26  Ville Skyttä  <scop@xemacs.org>
+
+	* scheme.el: Partial sync with GNU Emacs 21.3 (mostly DSSSL).
+	Add auto-mode-alist autoload cookie for *.dsl, *.dsssl.
+
+2003-03-09  Ben Wing  <ben@xemacs.org>
+
+	* Makefile:
+	Delete explicit compile:: and binkit: rules.
+	Don't add custom-load.elc to the list of generated elc's.
+
+2003-01-13  Rendhalver [Peter Brown]  <rendhalver@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.13 released.
+
+2003-01-06  Ville Skyttä  <scop@xemacs.org>
+
+	* scheme.el: Make auto-mode and interpreter-mode-alist modifications
+	autoload-only.
+
+2002-11-29  Ben Wing  <ben@xemacs.org>
+
+	* .cvsignore: Remove files now handled automatically by CVS.
+	* Makefile: Use `compile' instead of hard-coded `all'.
+
+2002-10-15  Ville Skyttä  <scop@xemacs.org>
+
+	* Makefile (srckit): Remove.
+
+2002-10-07  Rendhalver [Peter Brown]  <rendhalver@xemacs.org>
+
+	* Makefile (VERSION): XEmacs package 1.12 released.
+
+2002-09-30  Ville Skyttä  <scop@xemacs.org>
+
+	* scheme.el: Add autoloaded auto-mode-alist and
+	interpreter-mode-alist associations.
+
+1999-06-15  Karl M. Hegbloom  <karlheg@debian.org>
+
+	* scheme.el: Use group languages rather than group lisp to
+	eliminate redundant Options menu entry.
+
+1999-05-17  Karl M. Hegbloom  <karlheg@debian.org>
+
+	* cmuscheme.el (run-scheme): Revert change to
+	`process-connection-type'.  Mr. Stallman says it should use a pty, 
+	so that job control works.
+
+1999-01-06  Michael Sperber [Mr. Preprocessor]  <sperber@informatik.uni-tuebingen.de>
+
+	* scheme.el (scheme-mode-syntax-table): , is not a symbol
+	constituent.
+
+1998-09-08  Karl M. Hegbloom  <karlheg@bittersweet.inetarena.com>
+
+	* cmuscheme.el: Sync with GNU Emacs 20.2 (no real changes)
+	(run-scheme): Bind `process-connection-type' to force use of a
+	pipe rather than a pty, since `guile' tries to do readline
+	completion iff isatty ==> #t.
+
+1998-09-08  Karl M. Hegbloom  <karlheg@bittersweet.inetarena.com>
+
+	* scheme.el: Sync with GNU Emacs 20.2
+
+1998-04-11  SL Baur  <steve@altair.xemacs.org>
+
+	* cmuscheme48.el: New file.
+
+1998-01-24  SL Baur  <steve@altair.xemacs.org>
+
+	* Makefile (VERSION): Updated to package standard 1.0.
+	* package-info.in: Ditto.
+
+1998-01-12  SL Baur  <steve@altair.xemacs.org>
+
+	* Makefile: Update to newer package interface.
+
+1998-01-09  SL Baur  <steve@altair.xemacs.org>
+
+	* Repackaged.
+
+1998-01-08  Karl M. Hegbloom  <karlheg@bittersweet.inetarena.com>
+
+	* ChangeLog: Initial packaging for XEmacs 20.5
